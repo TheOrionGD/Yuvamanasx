@@ -1,0 +1,287 @@
+Strategic Research Proposal: Digital Health-Education Infrastructure powered by Google ADK & MCP
+
+Contextual Landscape of Health and Education
+Higher education is a key driver of personal growth and societal progress, serving as the bridge between youth and adulthood1. However, this transition occurs during a highly sensitive life phase when psychological vulnerabilities commonly manifest, with historical epidemiological data showing that approximately 75% of all lifetime mental disorders onset prior to the age of 242. Globally, the academic environment has increasingly become a crucible of physical and emotional distress3. Students navigate intense academic demands, socio-economic pressures, career uncertainties, and shifting environments4. The World Health Organization (WHO) World Mental Health International College Student (WMH-ICS) initiative has documented a profound rise in the prevalence of anxiety, depressive symptoms, and behavioral challenges1. These conditions directly undermine educational attainment, causing high dropout rates and poor academic performance1.
+
+In the Indian educational ecosystem, this crisis is amplified by high-stakes academic pressure, cultural stigma, and major resource constraints6. Despite the scale of the challenge, a massive treatment gap persists, estimated by the National Mental Health Survey to be between 70% and 92% due to low awareness, a shortage of professionals, and a fear of social discrimination6. These factors disproportionately lock rural and semi-urban student communities out of both quality healthcare and continuous education4.
+
+To bridge this divide, this proposal introduces AUREON as an Institutional R&D Reference Implementation for Public Healthcare & Education in India. AUREON is an innovative, tech-backed platform that aligns with institutional missions: using technology to enable affordable, high-quality healthcare and education, improving access across diverse communities, and driving better prevention and health outcomes for all. This updated iteration upgrades the ecosystem from a simple chatbot to a next-generation Multi-Agent Orchestration Network built on Google's Agent Development Kit (ADK) and the open-standard Model Context Protocol (MCP)9, powered by 100% free, open-source language models and Microsoft Presidio PII protection.
+
+Consolidated Problem Statement
+The Tripartite Gap in Healthcare & Education Access
+
+             [HEALTHCARE BARRIERS]                [EDUCATIONAL BARRIERS]
+          - Deep Social Stigma                 - Stigma-Induced Dropouts
+          - Lack of 24/7 Primary Triage        - Academic Performance Decline
+          - Shortage of Campus Counselors      - Low Regional Literacy Tools
+                    │                                    │
+                    └─────────────────┬──────────────────┘
+                                      ▼
+                           [THE SYSTEMIC CRACKS]
+                      - 70-92% Treatment Gap in India
+                      - Strict DPDPA Consent Compliance
+                      - N×M Connector Problem for EdTech Tools
+
+1. The Affordability and Prevention Gap in Youth Healthcare
+Traditional in-person psychiatric and physical wellness services in India are expensive, concentrated in metropolitan areas, and heavily reactive rather than preventive12. There is a severe lack of 24/7 accessible, low-cost, and non-stigmatizing primary healthcare triage tools5. This prevents vulnerable youth from identifying symptoms of anxiety, depression, and stress before they escalate into clinical crises2.
+
+2. The Quality and Access Gap in Inclusive Education
+While academic curriculum is increasingly digitized, psychoeducation and emotional wellness learning remain completely neglected6. Diverse student communities studying in Tier-2, Tier-3, and rural institutions lack access to high-quality, evidence-based cognitive-behavioral learning tools in their regional languages12. This "localization gap" isolates non-English-speaking youth, leading to academic burnout, high course-withdrawal rates, and diminished life outcomes2.
+
+3. The Security and Legal Compliance Bottleneck
+Vulnerable students are highly reluctant to seek support due to fear of data exposure, bullying, or institutional discrimination2. In India, the regulatory landscape demands absolute compliance with the Digital Personal Data Protection Act (DPDPA), 2023, and the DPDP Rules 202517. Digital health and education solutions must enforce verifiable parental consent for minors under 18 years of age and strictly prohibit behavioral monitoring, profiling, or tracking19.
+
+4. The "N×M" Integration Problem in Academic Systems
+EdTech and MedTech software in modern universities must connect to a vast array of disconnected local software—such as university scheduling tools, student directories, clinical counselor databases, WhatsApp notification routes, and secure academic document portals10. Historically, building custom API integrations for every model or tool created a fragile, unscalable "N×M" web of custom connectors, stalling the deployment of modern generative AI features10.
+
+Proposed Solution: The AUREON Multi-Agent Ecosystem
+AUREON is a secure, enterprise-scale web and mobile ecosystem built on Google’s Agent Development Kit (ADK)9 that leverages Model Context Protocol (MCP) standards to dynamically bridge youth healthcare and accessible psychoeducation11. By moving away from a monolithic, script-based system or proprietary cloud APIs, AUREON deploys a team of collaborative, specialized, model-agnostic AI Agents powered by open-source LLMs (Llama 3 / Gemma 2) and Microsoft Presidio PII defense9.
+
++===================================================================================================================+
+|                                  AUREON ENTERPRISE SYSTEM ARCHITECTURE BLUEPRINT                                  |
++===================================================================================================================+
+|  [LAYER 1: CLIENT & TOUCHPOINTS]                                                                                  |
+|   +-----------------------+     +-----------------------+     +-----------------------+     +-----------------+   |
+|   |   📱 Mobile Client    |     |    🌐 Web Portal      |     |    💬 Bot Bridges     |     | 🏷️ QR Access    |   |
+|   | (React Native/Flutter)|     |  (University SSO)     |     |  (WhatsApp/Telegram)  |     | (Campus Nodes)  |   |
+|   +-----------+-----------+     +-----------+-----------+     +-----------+-----------+     +--------+--------+   |
+|               |                             |                             |                          |            |
+|               +-----------------------------+--------------+--------------+--------------------------+            |
+|                                                            |                                                      |
++------------------------------------------------------------+------------------------------------------------------+
+|  [LAYER 2: EDGE SECURITY & DPDPA 2023 GATEWAY]             ▼ (Encrypted WebSockets / HTTPS / Zero-Rated Proxy)    |
+|   +-----------------------------------------------------------------------------------------------------------+   |
+|   |                                     🛡️ API Gateway & Reverse Proxy                                        |   |
+|   +--------------------------------------------------------+--------------------------------------------------+   |
+|                                                            |                                                      |
+|   +---------------------------+    +-----------------------+-------+    +-------------------------------------+   |
+|   | 🔐 Python OTP Consent GW  |--->| 🧽 Microsoft Presidio Engine  |--->| 🔑 SHA-256 Tokenization Engine (Tk) |   |
+|   |  (DPDPA Section 9 Check)  |    |  (Automated PII Scrubbing)    |    |  (Identity Decoupling Boundary)     |   |
+|   +---------------------------+    +-------------------------------+    +------------------+------------------+   |
+|                                                                                            |                      |
++--------------------------------------------------------------------------------------------+----------------------+
+|  [LAYER 3: CORE ORCHESTRATION]                                                             ▼ (Anonymized Payload) |
+|   +-----------------------------------------------------------------------------------------------------------+   |
+|   | ⚡ Python / FastAPI Host Core  <--->  🧠 Google ADK 2.0 Multi-Agent Orchestrator  <--->  🔄 A2A Graph      |   |
+|   +--------------------------------------------------------+--------------------------------------------------+   |
+|                                                            |                                                      |
++------------------------------------------------------------+------------------------------------------------------+
+|  [LAYER 4: COLLABORATIVE MULTI-AGENT NETWORK]              ▼                                                      |
+|   +-----------------------+     +-----------------------+     +-----------------------+     +-----------------+   |
+|   |  🩺 Triage Agent      |     |  🧘 CBT Companion     |     |  📚 Resource Agent    |     | 🚨 Escalation   |   |
+|   |  (PHQ-9 / GAD-7)      |     |  (Behavioral Act.)    |     |  (22-Language Hub)    |     |  (Crisis Inter.)|   |
+|   +-----------+-----------+     +-----------+-----------+     +-----------+-----------+     +--------+--------+   |
+|               |                             |                             |                          |            |
+|               +-----------------------------+--------------+--------------+--------------------------+            |
+|                                                            |                                                      |
++------------------------------------------------------------+------------------------------------------------------+
+|  [LAYER 5: INFERENCE & LLM SERVING]                        ▼ (Agent2Agent Protocol / Local Inference)             |
+|   +-----------------------------------------------------------------------------------------------------------+   |
+|   | 🖥️ vLLM / Ollama Server  <--->  🦙 Llama 3 8B (Triage)  |  💎 Gemma 2 9B (CBT)  |  🤖 Rasa NLU (Intents)   |   |
+|   +-----------------------------------------------------------------------------------------------------------+   |
+|                                                            ^                                                      |
+|                                                            | (McpToolset Router)                                  |
++------------------------------------------------------------+------------------------------------------------------+
+|  [LAYER 6: MODEL CONTEXT PROTOCOL (MCP)]                   ▼                                                      |
+|   +-----------------------------------------------------------------------------------------------------------+   |
+|   | 🔗 Native McpToolset Client / Router  <--->  📡 Transport Pipes: JSON-RPC 2.0 over SSE & stdio IPC        |   |
+|   +--------------------------------------------------------+--------------------------------------------------+   |
+|               |                                            |                                         |            |
+|               ▼                                            ▼                                         ▼            |
+|   +---------------------------+                +---------------------------+             +--------------------+   |
+|   |  📅 Calendar MCP Server   |                |   💾 Database MCP Server  |             | 🎧 Multilingual &  |   |
+|   |  (Google Workspace Slots) |                |   (Profile & Log Ops)     |             |    Audio MCP Server|   |
+|   +-----------+---------------+                +-----------+---------------+             +---------+----------+   |
+|               |                                            |                                       |              |
++---------------+--------------------------------------------+---------------------------------------+--------------+
+|  [LAYER 7: DECOUPLED STORAGE]                              |                                       |              |
+|               ▼                                            ▼                                       ▼              |
+|   +---------------------------+                +---------------------------+             +--------------------+   |
+|   | 🗄️ Relational Identity DB |                | 📊 Anonymized Trans. Logs |             | ☁️ Open Cloud Store|   |
+|   |  (PostgreSQL / Encrypted) |                |  (MongoDB Atlas under Tk) |             |  (Binaural Beats)  |   |
+|   +---------------------------+                +-----------+---------------+             +--------------------+   |
+|                                                            |                                                      |
+|   +---------------------------+                            |                             +--------------------+   |
+|   | 📦 Offline Client Cache   |<===========================+============================>| 📈 Admin Dashboard |   |
+|   |  (WatermelonDB / SQLite)  |       Periodic Offline Sync Engine                       |  (De-Identified)   |   |
+|   +---------------------------+                                                          +--------------------+   |
++===================================================================================================================+
+
+1. Collaborative Multi-Agent Orchestration (The Brains)
+Using the Google ADK, AUREON deploys specialized, task-oriented agents that collaborate through the Agent2Agent (A2A) protocol26, ensuring that safety guardrails are programmatically built in25:
+* Clinical Triage Agent: Executes and scores validated clinical diagnostic assessments (PHQ-9 and GAD-7) and evaluates trends over time27. It interprets user inputs to identify emotional and mental risks29.
+* Empathetic CBT Companion Agent: Delivers real-time, personalized Cognitive Behavioral Therapy (CBT) conversational patterns, mindfulness guidance, and structured gratitude journaling powered by local open-source Llama 3 / Gemma 2 models30.
+* Inclusive Resource Matching Agent: Analyzes the user's regional and linguistic context and matches them with localized psychoeducational videos, audios, and literature across 22 scheduled languages2.
+* Counselor Scheduling & Escalation Agent: Determines when human intervention is required14. It manages clinical appointment bookings, securely communicating with on-campus medical staff and helplines16.
+
+2. Model Context Protocol Integration (The Pipes)
+AUREON acts as an MCP Client, leveraging the ADK's native McpToolset class to discover and utilize external utilities securely11. Instead of hardcoding API integrations, we decouple data retrieval through dedicated MCP Servers10:
+   * Workspace/Calendar MCP Server: Connects directly to Google Workspace (Gmail, Calendar) to schedule anonymous slots on counselor timetables without leaking student identity24.
+   * Database MCP Server: Standardizes access to the decoupled clinical backend (SQLite/PostgreSQL databases), performing localized operations like securely storing masked transaction logs36.
+   * Multilingual Content & Audio MCP Server: Queries open cloud object repositories to serve localized psychoeducational guides and therapeutic Binaural Beats acoustic tracks across all 22 scheduled Indian languages34.
+This architecture isolates sensitive data39. MCP servers have restricted views and only execute the discrete operations requested by the host process, drastically reducing model hallucinations and eliminating unauthorized database scans22.
+
+Stepped-Care Healthcare & Educational Triage
+The platform operates on a clinical stepped-care model where the Google ADK orchestrates agent handoffs dynamically depending on clinical severity25.
+
+Clinical Severity Range | Health Triage Level | Integrated Healthcare Pathway | Core Educational Module | Orchestrated Agent / MCP Flow
+-----------------------------------------------------------------------------------------------------------------------------------------
+PHQ-9 / GAD-7: 0–4      | Level I: Sub-Clinical Wellness | Self-guided wellness, mood-tracking, and daily gratitude logs14. | Open-access mindfulness courses, sleep hygiene education, and localized self-care material4. | Triage Agent schedules daily check-ins; triggers Resource MCP Server for localized wellness media & audio therapy34.
+PHQ-9: 5–9 / GAD-7: 5–7 | Level II: Mild Distress | Conversational AI companion delivering supportive interactions2. | Interactive, evidence-based Cognitive Behavioral Therapy (CBT) and behavioral activation lessons2. | CBT Agent provides automated counseling sessions, running inside a sandboxed ADK environment with local Llama 3 / Gemma 2 models25.
+PHQ-9: 10–19 / GAD-7: 8–15 | Level III: Moderate Severity | Referrals to physical/telehealth counseling and direct appointment scheduling2. | Coping strategies, school-related stress management, and emotional resilience seminars12. | Escalation Agent utilizes Calendar MCP Server to locate and book available slots securely with a human doctor24.
+PHQ-9 >= 20 / GAD-7 >= 16 | Level IV: Crisis Intervention | Immediate automated trigger to local 24/7 emergency helplines and campus crisis teams41. | Direct guidance on crisis-coping steps and immediate de-escalation actions41. | Triage Agent executes clinical prompt-intercept; blocks conversational flow and directly alerts emergency response channels41.
+
+Technical & Compliance Architecture
+The system is designed with an emphasis on modularity, decoupling sensitive user details from AI analysis while scaling with high efficiency using 100% free and open-source models27.
+
+Technical Stack Specifications
+      * Mobile & Web Frontend: React Native or Flutter to ensure an offline-first, highly responsive experience across budget smartphones, featuring local WatermelonDB / SQLite caching for offline audio playback30.
+      * Agentic Host Core: Python/FastAPI environment executing Google ADK 2.0 with graph-based execution pipelines23.
+      * Generative AI Orchestrator: 100% Free & Open-Source LLMs (Llama 3 8B, Gemma 2 9B, Rasa NLU) served via local inference engines (vLLM / Ollama) over the Agent2Agent (A2A) protocol.
+      * Transport & IPC Layer: SSE (Server-Sent Events) and local Standard I/O (stdio) for high-speed, secure JSON-RPC 2.0 MCP communication22.
+      * Databases: PostgreSQL (relational identity profiles) physically decoupled from MongoDB Atlas / SQLite (which holds encrypted, anonymized chat transaction logs)54.
+      * Security & PII Scrubbing Engine: Microsoft Presidio PII Engine deployed before LLM inference to automatically detect, scrub, and anonymize Personal Identifiable Information (names, phone numbers, roll numbers, locations), ensuring zero data leakage under DPDPA 202325.
+
+Python Code Specification
+```python
+from google.adk import Agent
+from google.adk.tools import McpToolset
+from google.adk.tools.mcp_tool import StreamableHTTPConnectionParams
+
+# Initialize external capabilities dynamically through the Model Context Protocol
+calendar_mcp_tools = McpToolset(
+   name="calendar_mcp",
+   connection_params=StreamableHTTPConnectionParams(
+       url="http://workspace-mcp.campus.edu/sse"
+   )
+)
+
+# Initialize the Escalation Agent built with Google's ADK & Open-Source Local LLM
+escalation_agent = Agent(
+   name="escalation_and_scheduling_agent",
+   model="open-llama3-8b-local",
+   instruction="""
+   You help students schedule anonymous counseling sessions.
+   Use the provided calendar_mcp tool to list available dates and book appointments.
+   Never display or leak student real names; use the anonymized student token.
+   """,
+   tools=[calendar_mcp_tools]
+)
+```
+
+Verification and Compliance with DPDPA 2023
+Because we process youth health and education records, we enforce four layers of security to remain compliant with Section 9 child data rules17:
+      1. Strict Phase-1 Age Gating: Upon registration, users must declare their date of birth21. If they are a minor (under 18), they are routed directly to the parental verification screen20.
+      2. Verifiable Parental Consent (VPC) Gateway: Replaces government biometric APIs with a secure, Python-orchestrated OTP and digital consent signing workflow to confirm that an adult is authorizing the minor's account setup. Parents receive an auditable verification link or OTP via registered contact details without requiring Aadhaar or DigiLocker dependency.
+      3. Prohibition on Tracking (DPDPA Section 9(3)): Once a minor is identified, the ADK host disables analytics pipelines, behavioral profiling, user tracking, and custom notification patterns, rendering the minor’s profile completely passive and safe13.
+      4. Tokenized Decoupling Engine: A student's real name and ID are instantly hashed via a SHA-256 algorithm to generate an anonymous user token (Tk)2. All conversational sessions, scoring outcomes, and database entries are processed under Tk, ensuring zero tracking back to the real student identity8.
+
+Addressing the Adoption Gap: Community-Centric Engagement & Stigma-Free Access
+A common failure mode of healthcare technology is building a sophisticated system that end-users neither discover nor use due to fear of stigma. To drive user adoption across Tier-2 and Tier-3 institutions, AUREON employs targeted strategies to lower entry barriers and build communal trust:
+* Seamless Portal Integration: Integrating AUREON into existing University Student Portals via Single Sign-On (SSO) to reduce registration friction.
+* Peer-Led Advocacy: Launching 'Student Ambassador' programs (Wellness Ambassador Networks) to foster peer-to-peer trust and destigmatize the use of mental health support tools.
+* Physical-to-Digital Bridges: Utilizing 'Offline Access Nodes' through QR codes placed in high-traffic campus areas like libraries, cafeterias, and hostels for immediate access.
+* Anonymous Messaging Bridges: To eliminate the friction of downloading a dedicated app or fearing someone seeing a mental health app icon on their personal screen, AUREON deploys automated WhatsApp and Telegram bot bridges. Students can initiate Level I & Level II triage directly through messaging bots via encrypted webhooks.
+* Zero-Rated Telecom Bandwidth: In partnership with regional telecommunication operators, AUREON traffic is zero-rated. Rural students with zero mobile data balance can access crisis intervention, CBT counseling, and audio libraries without incurring cellular data charges.
+
+Acoustic Medicine & Therapeutic Frequency Audio Library
+To provide instant, non-invasive acoustic relief for students suffering from acute stress, anxiety, migraine, and study fatigue, AUREON features an integrated Acoustic Medicine & Therapeutic Frequency Audio Library:
+1. Anxiety, Panic & Racing Heart: Auto-mapped to 432 Hz Calming Resonance + Theta Brainwave Entrainment (4–8 Hz) to slow rapid heart rate and reduce acute cortisol levels.
+2. Acute Stress & Overwhelm: Auto-mapped to 528 Hz Cellular Repair Solfeggio + Alpha Relaxation Waves (8–12 Hz) to induce a tranquil mental state and emotional grounding after exams.
+3. Focus Fatigue & Brain Fog: Auto-mapped to 40 Hz Gamma Binaural Beats to stimulate neural synchronization and prefrontal cortex concentration during intense study sessions.
+4. Migraine & Cranial Tension: Auto-mapped to 174 Hz Natural Anesthetic Tuning + Delta Waves (0.5–4 Hz) to relieve physical head tension and sensory overload from screen fatigue.
+5. Insomnia & Sleep Disruption: Auto-mapped to Delta Sleep Induction Frequencies (0.5–3 Hz) to facilitate deep REM sleep and circadian rhythm recovery in noisy hostels.
+* Local Offline Audio Caching: During initial onboarding, core binaural audio loops are compressed and stored directly inside the local WatermelonDB / SQLite database. Students can play therapeutic frequency tracks instantly with zero network latency and zero cellular data consumption.
+
+Team Architecture & 6-Week Prototype Execution Roadmap
+AUREON is engineered by a specialized 6-member developer team spanning Computer Science & Engineering (CSE) and Information Technology (IT), executing across a rapid 6-week timeline:
+* Developer 1 (CSE) — Lead Systems & AI Architect: Configures Google ADK 2.0 and self-hosted Open-Source LLMs (Llama 3 / Gemma 2 via vLLM).
+* Developer 2 (IT) — Full-Stack & MCP Engineer: Builds standalone MCP Servers (Database, Calendar, Resource) and Python/FastAPI backend over SSE/stdio.
+* Developer 3 (CSE) — Mobile & Frontend Developer: Develops offline-first React Native/Flutter client with WatermelonDB local caching.
+* Developer 4 (IT) — Security & Compliance Engineer: Implements Microsoft Presidio PII scrubbing, Python OTP consent gateway, and SHA-256 token decoupling (Tk).
+* Developer 5 (CSE) — Localization & Resource Engineer: Configures Multilingual MCP Server across 22 scheduled Indian languages and builds Binaural Beats Audio Library.
+* Developer 6 (IT) — UI/UX & Analytics Engineer: Designs de-identified institutional admin dashboards and conducts latency benchmarking.
+
+6-Week Prototype Execution Roadmap:
+* Phase 1: ADK Core & Mobile Shell (Weeks 1–2): Setup React Native/Flutter framework shell, implement Python/FastAPI host core, basic age-gating DOB check, and initial database schemas.
+* Phase 2: Multi-Agent Network & MCP (Weeks 3–4): Deploy Google ADK 2.0 Triage & CBT Agents, integrate Open-Source LLMs over A2A protocol, and connect Calendar/Resource MCP Servers.
+* Phase 3: Presidio PII & DPDPA (Week 5): Deploy Microsoft Presidio PII Engine, Python OTP parental consent gateway, SHA-256 token decoupling (Tk), and AES-256 encryption.
+* Phase 4: Multilingual & Audio MCP (Week 6): Connect Multilingual MCP Server across 22 languages, deploy Binaural Beats Audio Library, build institutional dashboard, and conduct latency benchmarking.
+
+Institutional R&D Impact & Social Value
+By integrating Google’s Agent Development Kit with Model Context Protocols and open-source models, AUREON represents a highly replicable, world-class architecture designed to drive institutional healthcare transformation:
+
+                 INSTITUTIONAL R&D REFERENCE IMPLEMENTATION IMPACT
+┌────────────────────────────────────────────────────────────────────────┐
+│ 1. HEALTHCARE AFFORDABILITY: 24/7 primary care triage by specialized    │
+│    open-source AI Agents, removing costly assessment fees for youth.   │
+├────────────────────────────────────────────────────────────────────────┤
+│ 2. QUALITY EDUCATION ACCESS: Delivers highly customized, multilingual   │
+│    CBT and acoustic therapy across all 22 scheduled languages in India.│
+├────────────────────────────────────────────────────────────────────────┤
+│ 3. SCALE WITHOUT VENDOR LOCK-IN: The open-source MCP protocol and       │
+│    free LLM stack enable institutions to scale with zero licensing fees.│
+├────────────────────────────────────────────────────────────────────────┤
+│ 4. RIGOROUS DATA PRIVACY: Adheres to DPDPA 2023 child data protection   │
+│    via Microsoft Presidio and Python OTP consent, building deep trust.  │
+└────────────────────────────────────────────────────────────────────────┘
+
+AUREON bridges the gap between state-of-the-art AI technology and the practical needs of young, diverse student populations43. It stands ready to democratize preventive health, improve student retention, and strengthen the education frameworks of tomorrow's India5.
+
+Works cited
+         1. The World Mental Health International College Student(WMH-ICS) Initiative, https://www.hcp.med.harvard.edu/wmh/college_student_survey.php
+         2. SIH25092-Aureon_1_1.pdf
+         3. The WHO World Mental Health Surveys International College Student Project: Prevalence and Distribution of Mental Disorders - PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC6193834/
+         4. Depression, anxiety, and stress among college students: a Kashmir-based epidemiological study - PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC12457365/
+         5. Development of a Digital Mental Health and Psychological Support System for Students in Higher Education - Prezi, https://prezi.com/p/9k9r0fsjo0vv/development-of-a-digital-mental-health-and-psychological-support-system-for-students-in-higher-education/
+         6. Student Mental Health: Campuses are Rethinking Support Strategies - MHFA India, https://www.mhfaindia.com/blog/college-university/student-mental-health-crisis-indian-campuses-support
+         7. 70% of Indian Students Face Anxiety and Depression, Reveals Study | IndianVaidyas || Indian Vaidyas News, https://indianvaidyas.com/news_details/all-is-not-well-70-of-indian-students-suffer-from-anxiety-and-depression-study-finds
+         8. SIH 2025 Problem Dataset - Kaggle, https://www.kaggle.com/datasets/theprtsh/sih-2025-problem-dataset
+         9. Agent Development Kit | Gemini Enterprise Agent Platform | Google Cloud Documentation, https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/adk
+         10. What is the Model Context Protocol (MCP)? - Databricks, https://www.databricks.com/blog/what-is-model-context-protocol
+         11. Google ADK with MCP. Google's Agent Development Kit (ADK)… | by Arun Parmar | redbus India Blog | Medium, https://medium.com/redbus-in/google-adk-with-mcp-5ddcba997c9a
+         12. The Best Mental Health Apps in India, Your Mental Wellness Companion - RHOPE, https://rhope.in/blogs/2025/12/04/the-best-mental-health-apps-in-india-your-mental-wellness-companion/
+         13. Mental health apps in India: regulatory landscape and future directions - PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC12022849/
+         14. DEVELOPMENT OF DIGITAL MENTAL HEALTH AND PSYCHOLOGICAL SUPPORT SYSTEM FOR STUDENTS IN HIGHER EDUCATION - IRJMETS, https://www.irjmets.com/upload_newfiles/irjmets71000035313/paper_file/irjmets71000035313.pdf
+         15. Department of Consumer Affairs, GoI, invites innovative solutions for Consumer Issues under Smart India Hackathon 2025 - PIB, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2178592
+         16. Digital Mental Health Support for Students | PDF - Scribd, https://www.scribd.com/presentation/949493924/SIH25092-1
+         17. Digital Personal Data Protection Act India: Compliance Guide 2026 - Atlas Systems, https://www.atlassystems.com/blog/digital-personal-data-protection-act-india
+         18. Decoding the Digital Personal Data Protection Act, 2023 - EY, https://www.ey.com/en_in/insights/cybersecurity/decoding-the-digital-personal-data-protection-act-2023
+         19. Digital Personal Data Protection Act, 2023 DPDPA SECTION 9 WITH INTERPRETATION, https://www.dpdpa.com/dpdpa2023/chapter-2/section9.html
+         20. Legal Protection of Children's Data under India's Digital Personal Data Protection Act, 2023 - International Journal of Advances in Social Sciences, https://ijassonline.in/HTMLPaper.aspx?Journal=International%20Journal%20of%20Advances%20in%20Social%20Sciences;PID=2025-13-4-2
+         21. Children's Data Under DPDP: Parental Consent, Age Verification, and the Rules Every Business Must Follow - The Startup Zone, https://thestartupzone.in/dpdpa/dpdp-childrens-data-protection-parental-consent-india/
+         22. What is Model Context Protocol (MCP)? A guide | Google Cloud, https://cloud.google.com/discover/what-is-model-context-protocol
+         23. Google ADK, https://adk.dev/
+         24. Build a Google Workspace AI Agent with ADK and MCP, https://codelabs.developers.google.com/google-workspace-mcp-adk
+         25. Introducing Gemini Enterprise Agent Platform | Google Cloud Blog, https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform
+         26. Getting Started with MCP, ADK and A2A - Google Codelabs, https://codelabs.developers.google.com/codelabs/currency-agent
+         27. Smart India Hackathon 2025 Problem Statements | PDF | Agriculture | Farms - Scribd, https://www.scribd.com/document/911964330/Smart-India-Hackathon-Problem-Statements
+         28. The Effect of a Digital Mental Health Program on Anxiety and Depression Symptoms: Retrospective Analysis of Clinical Severity - PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC10582814/
+         29. Mental Health Chatbot Project Overview | PDF | Use Case | Usability - Scribd, https://www.scribd.com/document/906079916/SDA-Project-Report
+         30. Mental Health App Development: A Complete Guide for 2026 - Saigon Technology, https://saigontechnology.com/blog/mental-health-app-development/
+         31. A Mental Health Chatbot with Cognitive Skills for Personalised Behavioural Activation and Remote Health Monitoring - ResearchGate, https://www.researchgate.net/publication/360571822_A_Mental_Health_Chatbot_with_Cognitive_Skills_for_Personalised_Behavioural_Activation_and_Remote_Health_Monitoring
+         32. Artificial Intelligence-Based Chatbot for Student Mental Health Support - SCIRP, https://www.scirp.org/journal/paperinformation?paperid=133222
+         33. Smart India Hackathon 2025 Problem Statements | PDF | Artificial Intelligence - Scribd, https://www.scribd.com/document/976458019/Smart-India-Hackathon-2025-Problem-Statements-Engineering-Branch-Categorization
+         34. Create Expert Content: Building Capabilities for a Multi-Agent System with Google ADK, MCP, and Cloud Run, https://cloud.google.com/blog/topics/developers-practitioners/build-a-multi-agent-system-for-expert-content-with-google-adk-mcp-and-cloud-run-part-1
+         35. Model Context Protocol (MCP) explained: A practical technical overview for developers and architects - CodiLime, https://codilime.com/blog/model-context-protocol-explained/
+         36. Implementing an MCP Server with Google ADK | by Hamza Chergui - Medium, https://medium.com/@hamza.chergui/implementing-an-mcp-server-with-google-adk-68e616c1819c
+         37. MCP tools - Agent Development Kit (ADK), https://adk.dev/tools-custom/mcp-tools/
+         38. Consent Management Platform - Home - dpdpact.co.in, https://dpdpact.co.in/consent-management-platform/
+         39. Architecture - Model Context Protocol, https://modelcontextprotocol.io/specification/2025-11-25/architecture
+         40. Early Deployment of an Integrated Digital Platform (shamiriOS) for Scalable Youth Mental Health Service Delivery in Kenya: Development and Usability Study, https://humanfactors.jmir.org/2026/1/e79107
+         41. PHQ-9 Scoring & Interpretation: A Clinical Reference - SPRY : Physical Therapy Software, https://www.sprypt.com/proms/phq-9
+         42. Instructions for Patient Health Questionnaire (PHQ) and GAD-7 Measures, https://case.edu/medicine/wellness-pathway/sites/default/files/2018-05/instructions.pdf
+         43. Top 3 Mental Health & Wellness Apps in India (2025) - Nema Club, https://www.nemaclub.com/post/top-3-mental-health-wellness-apps-in-india-2025
+         44. IAPT Manual - Appendices and Helpful Resources - Royal College of Psychiatrists, https://www.rcpsych.ac.uk/docs/default-source/improving-care/nccmh/iapt/nccmh-iapt-manual-appendices-helpful-resources-v2.pdf
+         45. Nodal Center Locations - Smart India Hackathon, https://sih.gov.in/sih2025/nodalcenter
+         46. Internal Smart India Hackathon - 2025 - Malla Reddy College of Engineering, https://mrce.in/img/iicEvents/Internal%20SIH-%202025%20Report.pdf
+         47. Deploying a Mental Health Chatbot in Higher Education: The Development and Evaluation of Luna, an AI-Based Mental Health Support System - MDPI, https://www.mdpi.com/2073-431X/14/6/227
+         48. Wysa - Everyday Mental Health, https://www.wysa.com/
+         49. Mental Health App Development Services - Appinventiv, https://appinventiv.com/mental-health-app-development-services/
+         50. Building AI Agents with Google ADK, FastAPI, and MCP - DEV Community, https://dev.to/timtech4u/building-ai-agents-with-google-adk-fastapi-and-mcp-26h7
+         51. Google Gen AI SDK | Gemini Enterprise Agent Platform, https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/sdks/overview
+         52. Gemini - Agent Development Kit (ADK), https://adk.dev/agents/models/google-gemini/
+         53. Model Context Protocol Explained in 3 Levels of Difficulty - Machine Learning Mastery, https://machinelearningmastery.com/model-context-protocol-explained-in-3-levels-of-difficulty/
+         54. Social Risk Factors Contributing to Anxiety, Depression and Stress among Indian Healthcare Students during Lockdown, https://openpublichealthjournal.com/VOLUME/17/ELOCATOR/e18749445280047/
+         55. Governing Learner Data Risks in India: The DPDP Act and the Case for EdTech-Specific Regulation - Observer Research Foundation, https://www.orfonline.org/research/governing-learner-data-risks-in-india-the-dpdp-act-and-the-case-for-edtech-specific-regulation
+         56. Child Data Protection Under DPDP Act: Parental Consent Rules - King Stubb & Kasiva, https://ksandk.com/data-protection-and-data-privacy/child-data-protection-under-dpdp-act-parental-consent-rules/
