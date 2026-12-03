@@ -5,7 +5,7 @@ Higher education is a key driver of personal growth and societal progress, servi
 
 In the Indian educational ecosystem, this crisis is amplified by high-stakes academic pressure, cultural stigma, and major resource constraints6. Despite the scale of the challenge, a massive treatment gap persists, estimated by the National Mental Health Survey to be between 70% and 92% due to low awareness, a shortage of professionals, and a fear of social discrimination6. These factors disproportionately lock rural and semi-urban student communities out of both quality healthcare and continuous education4.
 
-To bridge this divide, this proposal introduces AUREON as an Institutional R&D Reference Implementation for Public Healthcare & Education in India. AUREON is an innovative, tech-backed platform that aligns with institutional missions: using technology to enable affordable, high-quality healthcare and education, improving access across diverse communities, and driving better prevention and health outcomes for all. This updated iteration upgrades the ecosystem from a simple chatbot to a next-generation Multi-Agent Orchestration Network built on Google's Agent Development Kit (ADK) and the open-standard Model Context Protocol (MCP)9, powered by 100% free, open-source language models and Microsoft Presidio PII protection.
+To bridge this divide, this proposal introduces Yuvamanasx as an Institutional R&D Reference Implementation for Public Healthcare & Education in India. Yuvamanasx is an innovative, tech-backed platform that aligns with institutional missions: using technology to enable affordable, high-quality healthcare and education, improving access across diverse communities, and driving better prevention and health outcomes for all. This updated iteration upgrades the ecosystem from a simple chatbot to a next-generation Multi-Agent Orchestration Network built on Google's Agent Development Kit (ADK) and the open-standard Model Context Protocol (MCP)9, powered by 100% free, open-source language models and Microsoft Presidio PII protection.
 
 Consolidated Problem Statement
 The Tripartite Gap in Healthcare & Education Access
@@ -34,11 +34,11 @@ Vulnerable students are highly reluctant to seek support due to fear of data exp
 4. The "N×M" Integration Problem in Academic Systems
 EdTech and MedTech software in modern universities must connect to a vast array of disconnected local software—such as university scheduling tools, student directories, clinical counselor databases, WhatsApp notification routes, and secure academic document portals10. Historically, building custom API integrations for every model or tool created a fragile, unscalable "N×M" web of custom connectors, stalling the deployment of modern generative AI features10.
 
-Proposed Solution: The AUREON Multi-Agent Ecosystem
-AUREON is a secure, enterprise-scale web and mobile ecosystem built on Google’s Agent Development Kit (ADK)9 that leverages Model Context Protocol (MCP) standards to dynamically bridge youth healthcare and accessible psychoeducation11. By moving away from a monolithic, script-based system or proprietary cloud APIs, AUREON deploys a team of collaborative, specialized, model-agnostic AI Agents powered by open-source LLMs (Llama 3 / Gemma 2) and Microsoft Presidio PII defense9.
+Proposed Solution: The Yuvamanasx Multi-Agent Ecosystem
+Yuvamanasx is a secure, enterprise-scale web and mobile ecosystem built on Google’s Agent Development Kit (ADK)9 that leverages Model Context Protocol (MCP) standards to dynamically bridge youth healthcare and accessible psychoeducation11. By moving away from a monolithic, script-based system or proprietary cloud APIs, Yuvamanasx deploys a team of collaborative, specialized, model-agnostic AI Agents powered by open-source LLMs (Llama 3 / Gemma 2) and Microsoft Presidio PII defense9.
 
 +===================================================================================================================+
-|                                  AUREON ENTERPRISE SYSTEM ARCHITECTURE BLUEPRINT                                  |
+|                                  Yuvamanasx ENTERPRISE SYSTEM ARCHITECTURE BLUEPRINT                                  |
 +===================================================================================================================+
 |  [LAYER 1: CLIENT & TOUCHPOINTS]                                                                                  |
 |   +-----------------------+     +-----------------------+     +-----------------------+     +-----------------+   |
@@ -108,14 +108,14 @@ AUREON is a secure, enterprise-scale web and mobile ecosystem built on Google’
 +===================================================================================================================+
 
 1. Collaborative Multi-Agent Orchestration (The Brains)
-Using the Google ADK, AUREON deploys specialized, task-oriented agents that collaborate through the Agent2Agent (A2A) protocol26, ensuring that safety guardrails are programmatically built in25:
+Using the Google ADK, Yuvamanasx deploys specialized, task-oriented agents that collaborate through the Agent2Agent (A2A) protocol26, ensuring that safety guardrails are programmatically built in25:
 * Clinical Triage Agent: Executes and scores validated clinical diagnostic assessments (PHQ-9 and GAD-7) and evaluates trends over time27. It interprets user inputs to identify emotional and mental risks29.
 * Empathetic CBT Companion Agent: Delivers real-time, personalized Cognitive Behavioral Therapy (CBT) conversational patterns, mindfulness guidance, and structured gratitude journaling powered by local open-source Llama 3 / Gemma 2 models30.
 * Inclusive Resource Matching Agent: Analyzes the user's regional and linguistic context and matches them with localized psychoeducational videos, audios, and literature across 22 scheduled languages2.
 * Counselor Scheduling & Escalation Agent: Determines when human intervention is required14. It manages clinical appointment bookings, securely communicating with on-campus medical staff and helplines16.
 
 2. Model Context Protocol Integration (The Pipes)
-AUREON acts as an MCP Client, leveraging the ADK's native McpToolset class to discover and utilize external utilities securely11. Instead of hardcoding API integrations, we decouple data retrieval through dedicated MCP Servers10:
+Yuvamanasx acts as an MCP Client, leveraging the ADK's native McpToolset class to discover and utilize external utilities securely11. Instead of hardcoding API integrations, we decouple data retrieval through dedicated MCP Servers10:
    * Workspace/Calendar MCP Server: Connects directly to Google Workspace (Gmail, Calendar) to schedule anonymous slots on counselor timetables without leaking student identity24.
    * Database MCP Server: Standardizes access to the decoupled clinical backend (SQLite/PostgreSQL databases), performing localized operations like securely storing masked transaction logs36.
    * Multilingual Content & Audio MCP Server: Queries open cloud object repositories to serve localized psychoeducational guides and therapeutic Binaural Beats acoustic tracks across all 22 scheduled Indian languages34.
@@ -177,15 +177,15 @@ Because we process youth health and education records, we enforce four layers of
       4. Tokenized Decoupling Engine: A student's real name and ID are instantly hashed via a SHA-256 algorithm to generate an anonymous user token (Tk)2. All conversational sessions, scoring outcomes, and database entries are processed under Tk, ensuring zero tracking back to the real student identity8.
 
 Addressing the Adoption Gap: Community-Centric Engagement & Stigma-Free Access
-A common failure mode of healthcare technology is building a sophisticated system that end-users neither discover nor use due to fear of stigma. To drive user adoption across Tier-2 and Tier-3 institutions, AUREON employs targeted strategies to lower entry barriers and build communal trust:
-* Seamless Portal Integration: Integrating AUREON into existing University Student Portals via Single Sign-On (SSO) to reduce registration friction.
+A common failure mode of healthcare technology is building a sophisticated system that end-users neither discover nor use due to fear of stigma. To drive user adoption across Tier-2 and Tier-3 institutions, Yuvamanasx employs targeted strategies to lower entry barriers and build communal trust:
+* Seamless Portal Integration: Integrating Yuvamanasx into existing University Student Portals via Single Sign-On (SSO) to reduce registration friction.
 * Peer-Led Advocacy: Launching 'Student Ambassador' programs (Wellness Ambassador Networks) to foster peer-to-peer trust and destigmatize the use of mental health support tools.
 * Physical-to-Digital Bridges: Utilizing 'Offline Access Nodes' through QR codes placed in high-traffic campus areas like libraries, cafeterias, and hostels for immediate access.
-* Anonymous Messaging Bridges: To eliminate the friction of downloading a dedicated app or fearing someone seeing a mental health app icon on their personal screen, AUREON deploys automated WhatsApp and Telegram bot bridges. Students can initiate Level I & Level II triage directly through messaging bots via encrypted webhooks.
-* Zero-Rated Telecom Bandwidth: In partnership with regional telecommunication operators, AUREON traffic is zero-rated. Rural students with zero mobile data balance can access crisis intervention, CBT counseling, and audio libraries without incurring cellular data charges.
+* Anonymous Messaging Bridges: To eliminate the friction of downloading a dedicated app or fearing someone seeing a mental health app icon on their personal screen, Yuvamanasx deploys automated WhatsApp and Telegram bot bridges. Students can initiate Level I & Level II triage directly through messaging bots via encrypted webhooks.
+* Zero-Rated Telecom Bandwidth: In partnership with regional telecommunication operators, Yuvamanasx traffic is zero-rated. Rural students with zero mobile data balance can access crisis intervention, CBT counseling, and audio libraries without incurring cellular data charges.
 
 Acoustic Medicine & Therapeutic Frequency Audio Library
-To provide instant, non-invasive acoustic relief for students suffering from acute stress, anxiety, migraine, and study fatigue, AUREON features an integrated Acoustic Medicine & Therapeutic Frequency Audio Library:
+To provide instant, non-invasive acoustic relief for students suffering from acute stress, anxiety, migraine, and study fatigue, Yuvamanasx features an integrated Acoustic Medicine & Therapeutic Frequency Audio Library:
 1. Anxiety, Panic & Racing Heart: Auto-mapped to 432 Hz Calming Resonance + Theta Brainwave Entrainment (4–8 Hz) to slow rapid heart rate and reduce acute cortisol levels.
 2. Acute Stress & Overwhelm: Auto-mapped to 528 Hz Cellular Repair Solfeggio + Alpha Relaxation Waves (8–12 Hz) to induce a tranquil mental state and emotional grounding after exams.
 3. Focus Fatigue & Brain Fog: Auto-mapped to 40 Hz Gamma Binaural Beats to stimulate neural synchronization and prefrontal cortex concentration during intense study sessions.
@@ -194,7 +194,7 @@ To provide instant, non-invasive acoustic relief for students suffering from acu
 * Local Offline Audio Caching: During initial onboarding, core binaural audio loops are compressed and stored directly inside the local WatermelonDB / SQLite database. Students can play therapeutic frequency tracks instantly with zero network latency and zero cellular data consumption.
 
 Team Architecture & 6-Week Prototype Execution Roadmap
-AUREON is engineered by a specialized 6-member developer team spanning Computer Science & Engineering (CSE) and Information Technology (IT), executing across a rapid 6-week timeline:
+Yuvamanasx is engineered by a specialized 6-member developer team spanning Computer Science & Engineering (CSE) and Information Technology (IT), executing across a rapid 6-week timeline:
 * Developer 1 (CSE) — Lead Systems & AI Architect: Configures Google ADK 2.0 and self-hosted Open-Source LLMs (Llama 3 / Gemma 2 via vLLM).
 * Developer 2 (IT) — Full-Stack & MCP Engineer: Builds standalone MCP Servers (Database, Calendar, Resource) and Python/FastAPI backend over SSE/stdio.
 * Developer 3 (CSE) — Mobile & Frontend Developer: Develops offline-first React Native/Flutter client with WatermelonDB local caching.
@@ -209,7 +209,7 @@ AUREON is engineered by a specialized 6-member developer team spanning Computer 
 * Phase 4: Multilingual & Audio MCP (Week 6): Connect Multilingual MCP Server across 22 languages, deploy Binaural Beats Audio Library, build institutional dashboard, and conduct latency benchmarking.
 
 Institutional R&D Impact & Social Value
-By integrating Google’s Agent Development Kit with Model Context Protocols and open-source models, AUREON represents a highly replicable, world-class architecture designed to drive institutional healthcare transformation:
+By integrating Google’s Agent Development Kit with Model Context Protocols and open-source models, Yuvamanasx represents a highly replicable, world-class architecture designed to drive institutional healthcare transformation:
 
                  INSTITUTIONAL R&D REFERENCE IMPLEMENTATION IMPACT
 ┌────────────────────────────────────────────────────────────────────────┐
@@ -226,11 +226,11 @@ By integrating Google’s Agent Development Kit with Model Context Protocols and
 │    via Microsoft Presidio and Python OTP consent, building deep trust.  │
 └────────────────────────────────────────────────────────────────────────┘
 
-AUREON bridges the gap between state-of-the-art AI technology and the practical needs of young, diverse student populations43. It stands ready to democratize preventive health, improve student retention, and strengthen the education frameworks of tomorrow's India5.
+Yuvamanasx bridges the gap between state-of-the-art AI technology and the practical needs of young, diverse student populations43. It stands ready to democratize preventive health, improve student retention, and strengthen the education frameworks of tomorrow's India5.
 
 Works cited
          1. The World Mental Health International College Student(WMH-ICS) Initiative, https://www.hcp.med.harvard.edu/wmh/college_student_survey.php
-         2. SIH25092-Aureon_1_1.pdf
+         2. SIH25092-Yuvamanasx_1_1.pdf
          3. The WHO World Mental Health Surveys International College Student Project: Prevalence and Distribution of Mental Disorders - PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC6193834/
          4. Depression, anxiety, and stress among college students: a Kashmir-based epidemiological study - PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC12457365/
          5. Development of a Digital Mental Health and Psychological Support System for Students in Higher Education - Prezi, https://prezi.com/p/9k9r0fsjo0vv/development-of-a-digital-mental-health-and-psychological-support-system-for-students-in-higher-education/

@@ -1,19 +1,19 @@
-# AUREON: Digital Health-Education Infrastructure for Diverse Indian Youth
+# Yuvamanasx: Digital Health-Education Infrastructure for Diverse Indian Youth
 ## Institutional R&D Reference Implementation & Technical Proposal
 
 ---
 
 ## 1. Executive Summary & Institutional Mission
 
-**AUREON** is an enterprise-scale, open-source reference implementation designed to bridge the severe healthcare and psychoeducational divide among Indian youth. Operating at the intersection of clinical triage, multi-agent AI orchestration, and regional localization, AUREON provides a secure, frictionless digital sanctuary for students facing high-stakes academic pressure, social isolation, and mental distress.
+**Yuvamanasx** is an enterprise-scale, open-source reference implementation designed to bridge the severe healthcare and psychoeducational divide among Indian youth. Operating at the intersection of clinical triage, multi-agent AI orchestration, and regional localization, Yuvamanasx provides a secure, frictionless digital sanctuary for students facing high-stakes academic pressure, social isolation, and mental distress.
 
-To ensure absolute national digital sovereignty and zero cost barrier, AUREON is architected strictly on **100% open-source and free technologies**, eliminating proprietary cloud dependencies and paid model APIs. The system integrates **Google's Agent Development Kit (ADK 2.0)** with self-hosted **Open-Source Large Language Models** (`Llama 3 8B`, `Gemma 2 9B`, and `Rasa NLU`), standardized over the **Model Context Protocol (MCP)** and **Agent2Agent (A2A)** communication standards.
+To ensure absolute national digital sovereignty and zero cost barrier, Yuvamanasx is architected strictly on **100% open-source and free technologies**, eliminating proprietary cloud dependencies and paid model APIs. The system integrates **Google's Agent Development Kit (ADK 2.0)** with self-hosted **Open-Source Large Language Models** (`Llama 3 8B`, `Gemma 2 9B`, and `Rasa NLU`), standardized over the **Model Context Protocol (MCP)** and **Agent2Agent (A2A)** communication standards.
 
 Compliance and student privacy are enforced at the architectural level: **Microsoft Presidio** powers an automated Personal Identifiable Information (PII) detection and scrubbing engine, while a custom **Python-Orchestrated OTP & Digital Consent Gateway** ensures strict adherence to India’s **Digital Personal Data Protection Act (DPDPA) 2023**, specifically Section 9 regarding minor safety and profiling bans.
 
 ```
 +---------------------------------------------------------------------------------------------------+
-|                                   AUREON CORE TECHNOLOGY STACK                                    |
+|                                   Yuvamanasx CORE TECHNOLOGY STACK                                    |
 +--------------------+---------------------+--------------------+--------------------+--------------+
 | Frontend Client    | Agentic Host Core   | AI Orchestrator    | Standardized Pipes | Security     |
 | React Native /     | Python / FastAPI    | Open-Source LLMs   | Model Context      | Microsoft    |
@@ -33,20 +33,20 @@ Students across India—particularly in **Tier-2, Tier-3, and rural institutions
 3. **English-Only Localization Barrier**: Mainstream digital wellness tools operate exclusively in English, alienating regional youth and non-metropolitan demographics.
 
 ### 2.2 Community-Centric Engagement & Discovery Strategy
-A common failure mode of healthcare technology is building a sophisticated system that end-users neither discover nor use due to fear of stigma. To drive user adoption across Tier-2 and Tier-3 institutions, AUREON employs targeted strategies to lower entry barriers and build communal trust:
+A common failure mode of healthcare technology is building a sophisticated system that end-users neither discover nor use due to fear of stigma. To drive user adoption across Tier-2 and Tier-3 institutions, Yuvamanasx employs targeted strategies to lower entry barriers and build communal trust:
 
-* **Seamless Portal Integration**: Integrating AUREON into existing University Student Portals via Single Sign-On (SSO) to reduce registration friction.
+* **Seamless Portal Integration**: Integrating Yuvamanasx into existing University Student Portals via Single Sign-On (SSO) to reduce registration friction.
 * **Peer-Led Advocacy**: Launching 'Student Ambassador' programs to foster peer-to-peer trust and destigmatize the use of mental health support tools.
 * **Physical-to-Digital Bridges**: Utilizing 'Offline Access Nodes' through QR codes placed in high-traffic campus areas like libraries, cafeterias, and hostels for immediate access.
 
 #### A. Frictionless Discovery ("How do they know about the system?")
-* **Institutional Onboarding & Campus Touchpoints**: AUREON partners directly with university administration and state school boards during annual student orientation. QR codes linked directly to the sanctuary are embedded onto **Student ID Cards**, library reading desks, campus notice boards, and examination hall tickets.
-* **Peer Ambassador Network**: Rather than labeling the platform as "psychiatric care," AUREON trains student leaders and campus clubs as **Wellness Ambassadors**. These ambassadors advocate for academic resilience and stress reduction, framing AUREON as an essential academic companion rather than a clinical tool.
+* **Institutional Onboarding & Campus Touchpoints**: Yuvamanasx partners directly with university administration and state school boards during annual student orientation. QR codes linked directly to the sanctuary are embedded onto **Student ID Cards**, library reading desks, campus notice boards, and examination hall tickets.
+* **Peer Ambassador Network**: Rather than labeling the platform as "psychiatric care," Yuvamanasx trains student leaders and campus clubs as **Wellness Ambassadors**. These ambassadors advocate for academic resilience and stress reduction, framing Yuvamanasx as an essential academic companion rather than a clinical tool.
 * **Regional Language Outreach**: Introductory guides and audio prompts are distributed across all **22 scheduled Indian languages**, breaking regional communication barriers from day one.
 
 #### B. Stigma-Free Access ("How do they use it without fear?")
-* **Anonymous WhatsApp & Telegram Bot Bridges**: To eliminate the friction of downloading a dedicated app or fearing someone seeing a mental health app icon on their personal screen, AUREON deploys automated **Messaging Bridges**. Students can initiate Level I & Level II clinical triage directly through WhatsApp or Telegram bots via encrypted, zero-footprint webhooks.
-* **Zero-Rated Telecom Bandwidth**: In partnership with regional telecommunication operators, AUREON traffic is **zero-rated**. Rural students with zero mobile data balance can access crisis intervention, CBT counseling, and audio libraries without incurring cellular data charges.
+* **Anonymous WhatsApp & Telegram Bot Bridges**: To eliminate the friction of downloading a dedicated app or fearing someone seeing a mental health app icon on their personal screen, Yuvamanasx deploys automated **Messaging Bridges**. Students can initiate Level I & Level II clinical triage directly through WhatsApp or Telegram bots via encrypted, zero-footprint webhooks.
+* **Zero-Rated Telecom Bandwidth**: In partnership with regional telecommunication operators, Yuvamanasx traffic is **zero-rated**. Rural students with zero mobile data balance can access crisis intervention, CBT counseling, and audio libraries without incurring cellular data charges.
 * **Offline-First WatermelonDB Caching**: For students in remote districts with intermittent connectivity, the mobile client caches core wellness tools, self-care logs, and acoustic therapy libraries locally using **SQLite / WatermelonDB**, ensuring zero latency and 24/7 availability.
 
 ---
@@ -144,7 +144,7 @@ graph TB
 ```
 
 ### 3.1 Google ADK 2.0 & Collaborative Multi-Agent Network
-Moving away from rigid, monolithic scripts, AUREON deploys a collaborative network of **4 specialized AI agents** orchestrated within a **Python / FastAPI** host core using **Google's Agent Development Kit (ADK 2.0)**. These agents collaborate dynamically over the open-standard **Agent2Agent (A2A) protocol**:
+Moving away from rigid, monolithic scripts, Yuvamanasx deploys a collaborative network of **4 specialized AI agents** orchestrated within a **Python / FastAPI** host core using **Google's Agent Development Kit (ADK 2.0)**. These agents collaborate dynamically over the open-standard **Agent2Agent (A2A) protocol**:
 
 1. **Clinical Triage Agent**: Executes and scores validated clinical instruments (**PHQ-9** for depression and **GAD-7** for anxiety). It continuously evaluates risk markers and routes students across a 4-tier care pathway.
 2. **Empathetic CBT Companion**: Delivers structured **Cognitive Behavioral Therapy (CBT)** patterns, cognitive reframing exercises, mindfulness guidance, and automated gratitude logging.
@@ -157,7 +157,7 @@ All reasoning, sentiment parsing, and dialogue generation are executed using **s
 * **NLU & Sentiment Parsing**: Powered by local **Rasa NLU** models trained specifically on Indian youth dialect, academic stress terminology, and culturally adaptive distress markers.
 
 ### 3.3 Model Context Protocol (MCP) Integration
-To eliminate the fragile "N×M" integration bottleneck between client interfaces and backend databases, AUREON adopts the open-standard **Model Context Protocol (MCP)**:
+To eliminate the fragile "N×M" integration bottleneck between client interfaces and backend databases, Yuvamanasx adopts the open-standard **Model Context Protocol (MCP)**:
 * **McpToolset Client**: The FastAPI backend and mobile clients act as standardized MCP clients, invoking utilities via **JSON-RPC 2.0** over **Server-Sent Events (SSE)** and local **Standard I/O (`stdio`)**.
 * **Database MCP Server**: Standardizes access to clinical records, ensuring all queries reference only anonymized tokens ($T_k$).
 * **Workspace / Calendar MCP Server**: Connects securely to institutional scheduling systems to book counselor appointments anonymously.
@@ -169,7 +169,7 @@ To eliminate the fragile "N×M" integration bottleneck between client interfaces
 
 ```
 +---------------------------------------------------------------------------------------------------+
-|                           AUREON DPDPA 2023 COMPLIANCE & SECURITY MATRIX                          |
+|                           Yuvamanasx DPDPA 2023 COMPLIANCE & SECURITY MATRIX                          |
 +-----------------------+----------------------------------+----------------------------------------+
 | Regulatory Requirement| Technical Mechanism              | Operational Safety Rationale           |
 +-----------------------+----------------------------------+----------------------------------------+
@@ -185,13 +185,13 @@ To eliminate the fragile "N×M" integration bottleneck between client interfaces
 Before any student text or chat prompt is transmitted to the open-source LLM inference layer, it passes through **Microsoft Presidio**—an enterprise-grade PII detection and anonymization engine. Presidio automatically scans, identifies, and scrubs sensitive entities (student names, phone numbers, email addresses, institutional roll numbers, and location details), replacing them with generic tags (e.g., `<PERSON>`, `<PHONE_NUMBER>`). This guarantees that AI models never process or store identifiable student information.
 
 ### 4.2 Python-Orchestrated OTP & Digital Consent Gateway
-To comply with **Section 9 of DPDPA 2023** (which mandates verifiable parental consent for minors under 18) without creating onboarding friction or relying on restricted government APIs (such as Aadhaar or DigiLocker), AUREON implements a custom **Python-Orchestrated OTP & Digital Consent System**:
+To comply with **Section 9 of DPDPA 2023** (which mandates verifiable parental consent for minors under 18) without creating onboarding friction or relying on restricted government APIs (such as Aadhaar or DigiLocker), Yuvamanasx implements a custom **Python-Orchestrated OTP & Digital Consent System**:
 * When a student under 18 registers, the Python backend initiates an automated consent workflow.
 * A cryptographic one-time password (**OTP**) or a digital signing link is generated and transmitted via SMS/email directly to the registered parent or guardian.
 * Once verified, the backend logs a **cryptographically signed consensus audit timestamp**, validating parental approval while storing zero permanent government ID or biometric documents.
 
 ### 4.3 SHA-256 Token Decoupling ($T_k$)
-AUREON enforces strict **physical database separation** between personal identity and mental health records:
+Yuvamanasx enforces strict **physical database separation** between personal identity and mental health records:
 * **Identity Database (PostgreSQL)**: Stores student login credentials, age-gating status, and parental consent logs.
 * **Health Database (MongoDB Atlas)**: Stores clinical triage scores, CBT chat histories, and mood logs.
 * **The Decoupling Bridge**: Upon authentication, the identity gateway generates a one-way cryptographically hashed token:
@@ -203,7 +203,7 @@ AUREON enforces strict **physical database separation** between personal identit
 ## 5. System Features (Exhaustive Specification)
 
 ### 5.1 Stepped-Care Clinical Triage Pathway
-AUREON maps student mental wellness across a clinical 4-tier pathway using automated **PHQ-9** and **GAD-7** scoring:
+Yuvamanasx maps student mental wellness across a clinical 4-tier pathway using automated **PHQ-9** and **GAD-7** scoring:
 * **Level I: Sub-Clinical Wellness (PHQ-9/GAD-7: 0–4)**: Self-guided wellness, mood tracking, and gratitude journaling. The Triage Agent schedules routine check-ins and invokes the Resource MCP Server.
 * **Level II: Mild Distress (PHQ-9: 5–9 / GAD-7: 5–7)**: Conversational AI companion delivering supportive interactions and interactive Cognitive Behavioral Therapy (CBT) modules inside a sandboxed ADK environment.
 * **Level III: Moderate Severity (PHQ-9: 10–19 / GAD-7: 8–15)**: Automated telehealth referrals and direct counselor appointment booking via the Calendar MCP Server.
@@ -231,7 +231,7 @@ AUREON maps student mental wellness across a clinical 4-tier pathway using autom
 
 ### 5.6 [SUB-FEATURE] Binaural Beats & Therapeutic Frequency Audio Library
 
-To provide instant, non-invasive acoustic relief for students suffering from acute stress, anxiety, migraine, and study fatigue, AUREON features an integrated **Acoustic Medicine & Therapeutic Frequency Audio Library**. 
+To provide instant, non-invasive acoustic relief for students suffering from acute stress, anxiety, migraine, and study fatigue, Yuvamanasx features an integrated **Acoustic Medicine & Therapeutic Frequency Audio Library**. 
 
 ```
 +---------------------------------------------------------------------------------------------------+
@@ -265,7 +265,7 @@ When a student logs a specific physical or emotional distress marker in the tria
 5. **Insomnia & Sleep Disruption**: Triggers **Delta Sleep Induction Frequencies (0.5–3 Hz)**, guiding brainwave activity into deep REM sleep and aiding circadian rhythm recovery for hostel students residing in noisy environments.
 
 #### B. Local Offline Audio Caching & Zero-Data Playback
-A critical engineering challenge in delivering high-fidelity acoustic therapy to rural and Tier-2/3 students is network bandwidth limitations. AUREON solves this via **intelligent local storage optimization**:
+A critical engineering challenge in delivering high-fidelity acoustic therapy to rural and Tier-2/3 students is network bandwidth limitations. Yuvamanasx solves this via **intelligent local storage optimization**:
 * During initial onboarding, the **Multilingual Content MCP Server** compresses and pushes core binaural audio loops to the mobile client.
 * These audio tracks are stored directly inside the local **WatermelonDB / SQLite** database.
 * Students can play therapeutic frequency tracks instantly, in background mode, with **zero network latency and zero cellular data consumption**, ensuring that acoustic stress relief is always accessible—even in offline hostel rooms or remote villages.
@@ -274,7 +274,7 @@ A critical engineering challenge in delivering high-fidelity acoustic therapy to
 
 ## 6. Team Architecture & Developer Responsibilities
 
-AUREON is engineered by a specialized 6-member developer team spanning Computer Science & Engineering (**CSE**) and Information Technology (**IT**), ensuring rigorous domain separation across AI orchestration, backend infrastructure, client responsiveness, and regulatory compliance:
+Yuvamanasx is engineered by a specialized 6-member developer team spanning Computer Science & Engineering (**CSE**) and Information Technology (**IT**), ensuring rigorous domain separation across AI orchestration, backend infrastructure, client responsiveness, and regulatory compliance:
 
 * **Developer 1 (CSE) — Lead Systems & AI Architect**: Architects the Google ADK 2.0 multi-agent network, designs A2A collaboration graphs, and configures self-hosted Open-Source LLMs (`Llama 3` / `Gemma 2` via `vLLM`).
 * **Developer 2 (IT) — Full-Stack & MCP Engineer**: Builds standalone MCP Servers (Database, Calendar, Resource), configures JSON-RPC transport over SSE and `stdio`, and develops the core Python / FastAPI backend.
@@ -312,4 +312,4 @@ AUREON is engineered by a specialized 6-member developer team spanning Computer 
 ```
 
 ### Expected Outcomes & Feasibility Verdict
-AUREON delivers a legally audited, technologically advanced, and socially transformative health-education infrastructure. By combining **Google ADK multi-agent orchestration**, **100% open-source LLMs**, **Model Context Protocol standardization**, **Microsoft Presidio PII scrubbing**, and **Python OTP digital consent**, AUREON proves that enterprise-grade mental health triage and acoustic therapy can be delivered to millions of youth across India—logically, technically, and without social stigma or financial barrier.
+Yuvamanasx delivers a legally audited, technologically advanced, and socially transformative health-education infrastructure. By combining **Google ADK multi-agent orchestration**, **100% open-source LLMs**, **Model Context Protocol standardization**, **Microsoft Presidio PII scrubbing**, and **Python OTP digital consent**, Yuvamanasx proves that enterprise-grade mental health triage and acoustic therapy can be delivered to millions of youth across India—logically, technically, and without social stigma or financial barrier.

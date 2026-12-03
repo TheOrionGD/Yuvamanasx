@@ -1,4 +1,4 @@
-# AUREON: Technical Implementation Guide
+# Yuvamanasx: Technical Implementation Guide
 
 To implement the system based on the gaps identified above, here are the detailed technical specifications to build the entire system:
 
@@ -67,7 +67,7 @@ Stores all clinical and interaction data referenced strictly by `tk_hash`.
 
 ### Triage Agent (Llama 3 8B)
 **System Prompt:** 
-> "You are the AUREON Clinical Triage Agent. Your goal is to administer the PHQ-9 and GAD-7 assessments conversationally. Ask one question at a time. Evaluate the user's response to assign a score from 0-3 for each symptom. Do not provide therapy; focus solely on clinical assessment and risk evaluation. If you detect self-harm intent, immediately output `[SYSTEM_ESCALATION_TRIGGER]`."
+> "You are the Yuvamanasx Clinical Triage Agent. Your goal is to administer the PHQ-9 and GAD-7 assessments conversationally. Ask one question at a time. Evaluate the user's response to assign a score from 0-3 for each symptom. Do not provide therapy; focus solely on clinical assessment and risk evaluation. If you detect self-harm intent, immediately output `[SYSTEM_ESCALATION_TRIGGER]`."
 
 ### Empathetic CBT Companion (Gemma 2 9B)
 **System Prompt:** 
@@ -119,7 +119,7 @@ services:
   fastapi_core:
     build: ./backend
     environment:
-      - DATABASE_URL=postgresql://user:pass@postgres:5432/aureon
+      - DATABASE_URL=postgresql://user:pass@postgres:5432/Yuvamanasx
       - MONGO_URI=mongodb://mongo:27017/health_logs
       - PRESIDIO_URL=http://presidio:3000
     depends_on:
